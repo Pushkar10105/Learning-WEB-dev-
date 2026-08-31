@@ -1,0 +1,41 @@
+
+
+html{
+
+
+    background-color: black;
+}
+
+h1{
+
+    color: white;
+}
+
+img{
+
+    border: 5px solid white;}
+
+
+#Heading{
+  font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+}
+
+p{
+    color: white;
+}
+
+div{
+    width: 50%;
+
+
+    margin: 25%;
+}
+
+.Text{
+
+    text-align: center;
+}
+
